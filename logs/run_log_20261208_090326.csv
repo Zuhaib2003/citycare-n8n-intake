@@ -1,0 +1,2 @@
+﻿timestamp,input,output,status
+2026-12-08T09:03:26.793-05:00,`{{ Object.values($('On form submission').first().json)[0],`{{ $json.output,success
