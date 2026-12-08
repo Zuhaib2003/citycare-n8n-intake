@@ -4,7 +4,7 @@ An automated n8n workflow that accepts patient messages via a web form, validate
 
 ## How to Import and Run
 1. Open n8n and create a new workflow.
-2. Click the top-right menu (`...`) -> **Import from File** and select `workflow.json`.
+2. Click the top-right menu (`...`) -> **Import from File** and select `citycare-n8n-intake.json`.
 3. Open the LLM Chat Model node and add your own **Google Gemini** or **Groq** API key credential (no API keys are stored in `workflow.json`).
 4. Click **Execute Workflow** and test with valid, empty, and invalid messages.
 
